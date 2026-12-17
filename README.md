@@ -19,4 +19,4 @@ Focusing on **Cloud Security & DevSecOps** — shifting security left into CI/CD
 #### Connect
 - **GitHub:** [github.com/rahulgaonkar40](https://github.com/rahulgaonkar40)
 - **LinkedIn:** [linkedin.com/in/gaonkarrahul](https://www.linkedin.com/in/gaonkarrahul/)
-- **Email:** rahulgaonkar40@gmail.com
+- **Email:** rahul.gaonkar880@gmail.com
